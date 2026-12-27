@@ -20,7 +20,7 @@ const MIDSUMMEREVENING  = {id: 'midsummer',         desc: 'Midsommar',  date: ne
 const CRAYFISHPARTY     = {id: 'crayfish',          desc: 'Kräftskiva', date: new Date(timeStampNow.getFullYear(), nov, 18),   urlID: '1ANLJuA04XkSKfIGDlmCI9OnS_kJXcw_z8ju5F3oDcDE',  sheetID: '0'};
 const CHRISTMASDINNER   = {id: 'christmasdinner',   desc: 'Julbord',    date: new Date(timeStampNow.getFullYear(), dec, 14),    urlID: '1JFpuigz7dy6gnQgxBjYi7so75Yj_A5jfUY575uQQxdk',  sheetID: '401376878'};
 const CHRISTMASEVENING  = {id: 'christmaseve',      desc: 'Julafton',   date: new Date(timeStampNow.getFullYear(), dec, 26),   urlID: '1JFpuigz7dy6gnQgxBjYi7so75Yj_A5jfUY575uQQxdk',  sheetID: '740624674'};
-const NEWYEARDINNER     = {id: 'newyear',           desc: 'Nyårsafton', date: new Date(timeStampNow.getFullYear(), dec, 31),   urlID: '',                                              sheetID: ''};
+const NEWYEARDINNER     = {id: 'newyear',           desc: 'Nyårsafton', date: new Date(timeStampNow.getFullYear(), dec, 31),   urlID: '1B_Y4sjn__GcC9ybmIX3A_ZdvkxIqA9tM4nd-9SUCfPw',  sheetID: '401376878'};
 
 //if( EPIPHANY.urlID.length > 0)            {feastHolidayList.push(EPIPHANY)};
 if( EASTEREVENING.urlID.length > 0)       {feastHolidayList.push(EASTEREVENING)};
